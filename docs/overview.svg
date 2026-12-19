@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 347" width="1080" height="347" font-family="Arial, Liberation Sans, sans-serif" role="img"><title>Spherical robot   /   Selected battery estimates</title>
+<rect width="1080" height="347" rx="20" fill="#101f30"/>
+<rect x="36" y="28" width="6" height="32" rx="3" fill="#7ce2cf"/>
+<text x="58" y="55" fill="white" font-size="32" font-weight="700">Spherical robot   /   Selected battery estimates</text>
+<text x="36" y="118" fill="white" font-size="23" font-weight="700">Mass</text>
+<text x="196" y="118" fill="#7ce2cf" font-size="23" font-weight="700">97.00 g</text>
+<text x="742" y="118" fill="#e7f0fa" font-size="21" font-weight="400">3.00 g below 100 g</text>
+<rect x="36" y="132" width="1008" height="17" fill="#354d63" rx="6"/>
+<rect x="36" y="132" width="977.76" height="17" fill="#7ce2cf" rx="6"/>
+<text x="36" y="217" fill="white" font-size="23" font-weight="700">Runtime</text>
+<text x="196" y="217" fill="#ffa084" font-size="23" font-weight="700">99.03 min</text>
+<text x="742" y="217" fill="#e7f0fa" font-size="21" font-weight="400">20.97 min short of 120 min</text>
+<rect x="36" y="231" width="1008" height="17" fill="#354d63" rx="6"/>
+<rect x="36" y="231" width="831.85" height="17" fill="#ffa084" rx="6"/>
+<text x="36" y="309" fill="#e7f0fa" font-size="21" font-weight="400">Runtime estimate    /    1,000 mAh × 85% usable capacity ÷ 515 mA × 60 minutes per hour</text>
+</svg>
